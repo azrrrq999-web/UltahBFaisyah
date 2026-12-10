@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selamat Ulang Tahun Sayang!</title>
+    <!-- Menghubungkan ke Google Fonts untuk tipografi yang estetik -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Menghubungkan ke file style.css -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- LAYAR KUNCI KODE RAHASIA -->
+    <div id="lock-screen" class="lock-screen">
+        <div class="lock-box">
+            <span class="badge">🔐 Kode Rahasia</span>
+            <h2>Buka Kejutan Spesial</h2>
+            <p class="lock-desc">Masukkan kode rahasia dulu untuk membuka halaman ulang tahun ini.</p>
+            <input type="password" id="passcode-input" class="passcode-input" placeholder="Masukkan kode..." autocomplete="off">
+            <button type="button" id="unlock-btn" class="btn-primary lock-btn">Buka Halaman</button>
+            <p id="lock-error" class="lock-error"></p>
+        </div>
+    </div>
+
+    <!-- BUNGKUS KONTEN UTAMA DI DALAM DIV INI -->
+    <div id="main-content" class="hidden-content">
+
+        <!-- Dekorasi Partikel Bintang Melayang -->
+        <div class="stars"></div>
+
+        <!-- BAGIAN 1: HERO / PEMBUKA -->
+        <header class="hero">
+            <div class="hero-content">
+                <!-- EDIT TANGGAL SPESIAL DI SINI -->
+                <span class="badge">✨ Edisi Spesial Ulang Tahun ✨</span>
+                <!-- EDIT NAMA PACARMU DI SINI -->
+                <h1>Happy Birthday, <span class="gold-text">Sayang!</span></h1>
+                <p class="subtitle">Terima kasih sudah hadir dan membuat hari-hariku jauh lebih berwarna. Halaman kecil ini dibuat khusus untuk merayakan dirimu.</p>
+                <a href="#surat" class="btn-primary">Buka Kejutanmu ↓</a>
+            </div>
+        </header>
+
+        <!-- BAGIAN 2: SURAT CINTA -->
+        <section id="surat" class="section">
+            <div class="container">
+                <h2 class="section-title">Sebuah Surat Untukmu</h2>
+                <div class="letter-card">
+                    <p class="letter-greeting">Hai Sayang,</p>
+                    <!-- EDIT ISI SURAT CINTA DI SINI -->
+                    <p>Selamat bertambah usia! Di hari spesialmu ini, aku cuma mau bilang betapa bersyukurnya aku punya kamu di hidupku. Terima kasih sudah selalu sabar, selalu ada di saat senang maupun susah, dan selalu jadi tempat pulang paling nyaman.</p>
+                    <p>Semoga di umur yang baru ini, semua hal baik selalu menyertaimu. Sehat selalu, dilancarkan segala urusan dan impiannya, dan semoga kita bisa terus merayakan ulang tahun-ulang tahun berikutnya bersama-sama.</p>
+                    <p class="letter-sign">Dengan penuh cinta,<br><strong class="gold-text">Orang yang paling sayang kamu ❤️</strong></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- BAGIAN 3: GALERI KENANGAN -->
+        <section id="galeri" class="section bg-darker">
+            <div class="container">
+                <h2 class="section-title">Momen Favorit Kita</h2>
+                <p class="section-desc">Beberapa potongan cerita yang selalu bikin senyum-senyum sendiri kalau diingat.</p>
+                
+                <div class="gallery-grid">
+                    <!-- FOTO 1 -->
+                    <div class="photo-card">
+                        <img src="https://user71550.na.imgto.link/public/20261210/f72262c5e035937fd286a5f7-whatsapp-image-2026-12-10-at-10-04-26.avif" alt="Kenangan 1">
+                        <div class="photo-caption">proud of you sayang,gaada manusia yang sempurna,tapi aku tau kamu selalu berusaha menjadi laki laki yang aku mau ✨</div>
+                    </div>
+
+                    <!-- FOTO 2 -->
+                    <div class="photo-card">
+                        <img src="https://user71550.na.imgto.link/public/20261210/a090c8c2ede3dec02cd2167d-whatsapp-image-2026-12-10-at-10-04-27-1.avif" alt="Kenangan 2">
+                        <div class="photo-caption">"cintaku tidak akan pernah pudar untukmu, hanya akan tetap sama seperti saat pertama kali aku jatuh cinta kepadamu”</div>
+                    </div>
+
+                    <!-- FOTO 3 -->
+                    <div class="photo-card">
+                        <img src="https://user71550.na.imgto.link/public/20261210/bf84661889de255088e1f2c3-whatsapp-image-2026-12-10-at-10-04-27.avif" alt="Kenangan 3">
+                        <div class="photo-caption">Selalu suka setiap momen sama kamu ❤️</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BAGIAN 4: ALASAN AKU SAYANG KAMU (KARTU FLIP INTERAKTIF) -->
+        <section id="alasan" class="section">
+            <div class="container">
+                <h2 class="section-title">Hal yang Aku Suka Dari Kamu</h2>
+                <p class="section-desc">Arahkan kursor (atau sentuh kartu di HP) untuk membuka pesannya!</p>
+
+                <div class="cards-grid">
+                    <!-- KARTU 1 -->
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <span class="card-number">01</span>
+                                <h3>Senyummu</h3>
+                            </div>
+                            <div class="flip-card-back">
+                                <p>Senyum kamu itu obat paling ampuh kalau hariku lagi capek atau berantakan.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- KARTU 2 -->
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <span class="card-number">02</span>
+                                <h3>Perhatianmu</h3>
+                            </div>
+                            <div class="flip-card-back">
+                                <p>Hal-hal kecil yang selalu kamu ingat tentang aku bikin aku merasa sangat dihargai.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- KARTU 3 -->
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <span class="card-number">03</span>
+                                <h3>Sabarnya Kamu</h3>
+                            </div>
+                            <div class="flip-card-back">
+                                <p>Terima kasih sudah selalu ngertiin sifatku dan mau tumbuh bareng-bareng.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <p>Dibuat dengan ❤️ khusus untuk ulang tahunmu.</p>
+        </footer>
+
+    </div>
+
+    <script>
+        const KODE_RAHASIA = "12122026";
+
+        const lockScreen = document.getElementById("lock-screen");
+        const mainContent = document.getElementById("main-content");
+        const passcodeInput = document.getElementById("passcode-input");
+        const unlockBtn = document.getElementById("unlock-btn");
+        const lockError = document.getElementById("lock-error");
+
+        function cekKode() {
+            const inputVal = passcodeInput.value.trim();
+
+            if (inputVal === KODE_RAHASIA) {
+                lockScreen.style.display = "none";
+                mainContent.classList.remove("hidden-content");
+                window.scrollTo(0, 0);
+            } else {
+                lockError.textContent = "Kodenya masih salah, coba lagi ya!";
+                passcodeInput.value = "";
+                passcodeInput.focus();
+            }
+        }
+
+        unlockBtn.addEventListener("click", cekKode);
+
+        passcodeInput.addEventListener("keydown", function (event) {
+            if (event.key === "Enter") {
+                cekKode();
+            }
+        });
+    </script>
+
+</body>
+</html>
